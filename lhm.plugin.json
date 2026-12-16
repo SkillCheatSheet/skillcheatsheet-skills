@@ -1,7 +1,7 @@
 {
   "identifier": "skillcheatsheet-mcp",
   "name": "SkillCheatSheet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search 11,800+ public AI agent skills graded out of 100 by 27 fixed code checks, inspect safety flags, read SKILL.md files at their scored commit, and score your own skill.",
   "author": "SkillCheatSheet",
   "authorUrl": "https://github.com/SkillCheatSheet",
