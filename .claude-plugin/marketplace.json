@@ -1,0 +1,20 @@
+{
+  "name": "skillcheatsheet-skills",
+  "owner": {
+    "name": "SkillCheatSheet",
+    "url": "https://skillcheatsheet.com"
+  },
+  "metadata": {
+    "description": "Official SkillCheatSheet skills and MCP server documentation for auditing, scoring, and discovering verified SKILL.md files.",
+    "version": "1.0.0",
+    "homepage": "https://skillcheatsheet.com"
+  },
+  "plugins": [
+    {
+      "name": "skill-auditor",
+      "description": "Audit any SKILL.md folder against SkillCheatSheet's 27 fixed quality and safety checks before installing or publishing.",
+      "source": "./skills/skill-auditor",
+      "version": "1.0.0"
+    }
+  ]
+}
