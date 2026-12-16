@@ -1,0 +1,24 @@
+{
+  "identifier": "skillcheatsheet-mcp",
+  "name": "SkillCheatSheet",
+  "version": "1.0.0",
+  "description": "Search 11,800+ public AI agent skills graded out of 100 by 27 fixed code checks, inspect safety flags, read SKILL.md files at their scored commit, and score your own skill.",
+  "author": "SkillCheatSheet",
+  "authorUrl": "https://github.com/SkillCheatSheet",
+  "homepage": "https://skillcheatsheet.com",
+  "icon": "https://skillcheatsheet.com/apple-touch-icon.png",
+  "cloudEndpoint": "https://skillcheatsheet.com/mcp",
+  "tags": ["claude-code", "agent-skills", "skill-md", "mcp", "code-quality", "ai-agents"],
+  "tools": [
+    { "name": "find_skills", "description": "Search public AI skills by keyword, occupation, field, Verified status, or minimum code score." },
+    { "name": "skill_card", "description": "Show a skill's 8-group 100-point code score, builder score, file list, pinned commit, and install command." },
+    { "name": "read_skill", "description": "Read a skill's SKILL.md (and optionally scripts) from GitHub at its scored commit with safety flags." },
+    { "name": "score_skill", "description": "Score your own SKILL.md out of 100 (code) and 10 (builder) with exact failing checks." },
+    { "name": "starter_pack", "description": "Get a curated starter pack of high-scoring skills for any of 11 fields and 59 occupations." }
+  ],
+  "prompts": [
+    { "name": "starter_pack_for_my_job", "description": "Choose a role and inspect a starter pack of verified skills before installing." },
+    { "name": "build_or_fix_skill", "description": "Draft or improve a SKILL.md iteratively using score_skill until it passes Verified (80+)." }
+  ],
+  "resources": []
+}
